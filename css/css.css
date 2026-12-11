@@ -38,9 +38,6 @@ body{
 	font-family: 'Roboto', sans-serif;
 	color:#222;
 	/*animation: toWhite 3s ease-in forwards;*/
-	-webkit-user-select: none; /* Safari */
-	-ms-user-select: none; /* IE 10+ and Edge */
-	user-select: none; /* Standard syntax */
 }
 
 .scroll{
@@ -63,14 +60,14 @@ a{
 	text-decoration:none;
 }
 
-profiles{
+.artist-profiles{
 	position: relative;
 	display: block;
 	padding: 21vh 0vh 0vh;
 	text-align: center;
 }
 
-square{
+.artist-card{
 	position:relative;
 	display: inline-block;
 	top:0vh;
@@ -81,7 +78,7 @@ square{
 	text-align: center;
 }
 
-square img{
+.artist-card img{
 	position: relative;
 	display: block;
 	width:30vh;
@@ -90,18 +87,19 @@ square img{
 	overflow: hidden;
 }
 
-square a span{
+.artist-card a span{
 	text-align: center;
 }
 
-bio{
+.page-copy{
 	position: absolute;
 	display:block;
 	top:20vh;
 	left:50vw;
-	bottom:20vh;
+	height:60vh;
     transform: translate(-50%, 0%);
-	width: 30vw;
+	width:calc(30vw + 40vh);
+	box-sizing:border-box;
 	padding:5vh 20vh;
 	line-height: 3.3vh;
 	font-size: 1.75vh;
@@ -118,7 +116,15 @@ bio{
 	
 }
 
-bio img{
+.contact-copy{
+	top:15vh;
+	bottom:auto;
+	width:min(80vh, 80vw);
+	height:min(80vh, 80vw);
+	box-sizing:border-box;
+}
+
+.page-copy img{
 	position: relative;
 	display: block;
 	width:100%;
@@ -127,31 +133,17 @@ bio img{
 	height:auto;
 }
 
-bio a span h2{
+.page-copy a span h2{
 	text-decoration: underline;
 }
 
-contacto{
-	position: absolute;
-	display: none;
-	opacity: 0;
-	right:0px;
-	bottom:10vh;
-	font-size: 1.75vh;
-	top:50vh;
-	text-align: right;
-	padding: 10vh;
-	color:white;
-	user-select:text;
-	z-index: 1000;
-}
 
-profile{
+.artist-profile{
 	position: absolute;
 	display:block;
 	top:20vh;
 	left:50vw;
-	bottom:0vh;
+	height:80vh;
 	width: 30vw;
 	transform: translate(-25vw,0vw);
 	padding: 0vh 20vh;
@@ -163,28 +155,24 @@ profile{
 	text-justify: auto;
 }
 
-profile img{
+.artist-profile img{
 	width:50vh;
 }
 
 
-state{
+.profile-state{
 	position: relative;
 	display:block;
 }
 
-obra{
-	position:relative;
-	bottom:0px;
-}
 
-.loading {
-  background: url("img/loading.gif") no-repeat center;
+.loading, .is-loading {
+  background: url("../img/loading.gif") no-repeat center;
 }
 
 @media only screen and (max-width: 1025px) {
 	
-	profiles{
+	.artist-profiles{
 		position: relative;
 		display: block;
 		margin:21vh 10vw;
@@ -194,24 +182,43 @@ obra{
 		background-image: linear-gradient(to top, white 95%, transparent);
 	}
 
-	bio{
-		padding: 5vw;
-		width:75vw;
+	.page-copy{
+		top:20vh;
+		top:20dvh;
+		left:calc(8vh + 4vw);
+		transform:none;
+		height:80vh;
+		height:80dvh;
+		width:calc(100vw - 8vh - 8vw);
+		padding:5vw;
 	}
 
-	bio img{
+	.contact-copy{
+		top:20vh;
+		top:20dvh;
+		left:calc(8vh + 4vw);
+		transform:none;
+		width:calc(100vw - 8vh - 8vw);
+		height:80vh;
+		height:80dvh;
+	}
+
+	.page-copy img{
 		min-width: 50vw;
 	}
 
-	profile{
+	.artist-profile{
 		position: absolute;
 		display:block;
 		top:20vh;
-		left:12vw;
-		bottom:0vh;
-		width: 81vw;
-		transform: translate(0vw,0vw);
-		padding: 0vh 1vh 0vh 0vh;
+		top:20dvh;
+		left:calc(8vh + 4vw);
+		height:80vh;
+		height:80dvh;
+		width:calc(100vw - 8vh - 8vw);
+		transform:none;
+		box-sizing:border-box;
+		padding:5vw 1vh 0vh 0vh;
 		line-height: 3.3vh;
 		font-size: 1.75vh;
 		overflow-x:hidden;
@@ -220,8 +227,8 @@ obra{
 		text-justify: auto;
 	}
 
-	profile img{
-		width:81vw;
+	.artist-profile img{
+		width:100%;
 	}
 
 }

@@ -1,5 +1,5 @@
 
-logo{
+.site-logo{
 	position:fixed;
 	display:block;
 	top:0vh;
@@ -7,12 +7,12 @@ logo{
 	z-index:500;
 }
 
-logo img{
+.site-logo img{
 	width:21vh;
 	filter: invert(0);
 }
 
-front{
+.site-nav{
 	position:fixed;
 	display:block;
 	top:0px;
@@ -25,10 +25,10 @@ front{
 	z-index:1000;
 }
 
-front a{
+.site-nav a{
 }
 
-front a span{
+.site-nav a span{
 	position: fixed;
 	display:block;
 	left:2vh;

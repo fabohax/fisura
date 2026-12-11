@@ -22,7 +22,7 @@
 }
 
 
-logo img{
+.site-logo img{
 	width:21vh;
 	filter: invert(1);
 }

@@ -1,40 +1,37 @@
-<!DOCTYPE HTML5>
+<!doctype html>
 <html>
 <head>
-  <title>FISURA</title>
+	<title>Inés Wiese | Fisura Galería</title>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 
 	<!-- Primary Meta Tags -->
-	<title>Ines Wiese</title>
-	<meta name="title" content="Fisura Galería">
+	<meta name="title" content="Inés Wiese | Fisura Galería">
 	<meta name="description" content="Fisura es un proyecto creado por los artistas Samuel Chambi y Natalia Documet.
 
 	En conjunto crearon una galería donde las barreras establecidas por las grandes instituciones del arte se rompen, donde las relaciones son horizontales y el arte, en vez de intimidar, invita a acercarse, disfrutarlo y conocerlo.">
 
 	<!-- Open Graph / Facebook -->
 	<meta property="og:type" content="website">
-	<meta property="og:url" content="http://fisuragaleria.com/">
-	<meta property="og:title" content="Fisura Galería">
+	<meta property="og:url" content="https://fisuragaleria.com/ines">
+	<meta property="og:title" content="Inés Wiese | Fisura Galería">
 	<meta property="og:description" content="Fisura es un proyecto creado por los artistas Samuel Chambi y Natalia Documet.
 
 	En conjunto crearon una galería donde las barreras establecidas por las grandes instituciones del arte se rompen, donde las relaciones son horizontales y el arte, en vez de intimidar, invita a acercarse, disfrutarlo y conocerlo.">
-	<meta property="og:image" content="https://raw.githubusercontent.com/fabohax/fisura/master/img/cover.jpg">
+	<meta property="og:image" content="https://fisuragaleria.com/img/cover.jpg">
 
 	<!-- Twitter -->
 	<meta property="twitter:card" content="summary_large_image">
-	<meta property="twitter:url" content="http://fisuragaleria.com/">
-	<meta property="twitter:title" content="Fisura Galería">
+	<meta property="twitter:url" content="https://fisuragaleria.com/ines">
+	<meta property="twitter:title" content="Inés Wiese | Fisura Galería">
 	<meta property="twitter:description" content="Fisura es un proyecto creado por los artistas Samuel Chambi y Natalia Documet.
 	En conjunto crearon una galería donde las barreras establecidas por las grandes instituciones del arte se rompen, donde las relaciones son horizontales y el arte, en vez de intimidar, invita a acercarse, disfrutarlo y conocerlo.">
-	<meta property="twitter:image" content="https://raw.githubusercontent.com/fabohax/fisura/master/img/cover.jpg">
+	<meta property="twitter:image" content="https://fisuragaleria.com/img/cover.jpg">
 
 	<link rel="stylesheet" href="css/css.css">
 	<link rel="stylesheet" href="css/front.css">
 	<link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
 
-	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-	<script src="js/js.js"></script>
 
 	<link rel="shortcut icon" href="ico/favicon.ico" type="image/x-icon">
 	<link rel="icon" href="ico/favicon.ico" type="image/x-icon">
@@ -61,25 +58,26 @@
 			cursor: crosshair;
 		}
 	</style>
+	<script src="js/image-loading.js" defer></script>
 </head>
 <body>
-	<front>
+	<nav class="site-nav" role="navigation" aria-label="Navegación principal">
 		<a href="index"><span id="inicio">INICIO</span></a>
 		<a href="obras"><span id="obras">OBRAS</span></a>
 		<a href="artistas"><span id="artistas">ARTISTAS</span></a>
 		<a href="nosotros"><span id="nosotros">NOSOTROS</span></a>
 		<a href="contacto"><span id="contacto">CONTACTO</span></a>
-	</front>
-	<logo>
-		<a href="index"><img src="img/logo.svg">	</a>
-	</logo>
-	<profile>
-		<img class="loading" src="img/art/A10/face.jpg">
+	</nav>
+	<div class="site-logo">
+		<a href="index"><img src="img/logo.svg" alt="Fisura Galería">	</a>
+	</div>
+	<main class="artist-profile">
+		<img class="loading" src="img/art/A10/face.jpg" alt="Portrait of Inés Wiese">
 		<br>
 		<h2><span><strong>Inés Wiese</strong></span></h2>
 		<br>
 		<br>
-		<state>
+		<div class="profile-state">
 			<span>
 				Inés Wiese estudió artes plásticas, con mención en escultura, en la Pontificia Universidad Católica del Perú. Su obra gira en torno a la espacialidad y se vale de la trasposición del peso, materialidad y emplazamiento de distintos elementos para construir un discurso que aflora de lo éxtimo. Entendiendo que su autopercepción se ve afectada por las condiciones ‘objetivas’ dentro de las que se encuentra, busca instalar imágenes íntimas de vuelta en su entorno para así asimilar la contradicción entre la mirada del poeta y la del geómetra y encontrar en distintos espacios una dimensión habitable.
 				<br><br>
@@ -103,20 +101,9 @@
 
 			<h5>2013-2014</h5>
 			    <span>Reseñas de películas ALTAVOZ. </span>
-		</state>
+		</div>
 		<br>
 		<a href="obras"><span><h3>Obra</h3></span></a>
 	</art>
-	<script src="https://embed.small.chat/T013VD8U8KZG015N06PG7P.js" async></script>
-	<script type="text/javascript">
-		$(document).ready(function(){
-			$('#bio')
-			.wrap('<span style="display:inline-block"></span>')
-			.css('display', 'block')
-			.parent()
-			.zoom();
-		});
-	</script>
-	<script></script>
 </body>
 </html>

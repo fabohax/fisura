@@ -1,26 +1,33 @@
-$(document).ready(function(){
-	function loop(){
+document.addEventListener('DOMContentLoaded', function () {
+  const frames = Array.from({ length: 10 }, (_, index) =>
+    document.getElementById(String(index + 1))
+  ).filter(Boolean);
+  const fadeDuration = 1500;
+  const frameDuration = 6000;
+  let activeIndex = 0;
 
-  		t1 = 1500;
-  		t2 = t1*2;
+  if (!frames.length) return;
 
-  		t3 = t1*32;
+  frames.forEach((frame) => {
+    frame.classList.add('hero-frame');
+    frame.style.display = 'none';
+    frame.style.opacity = '0';
+  });
 
+  function showNextFrame() {
+    const frame = frames[activeIndex];
+    frame.style.display = 'block';
+    requestAnimationFrame(() => { frame.style.opacity = '1'; });
 
-  		$('mouth img#1').fadeIn(t1).delay(t2).fadeOut(t1);
-    	$('mouth img#2').delay(t1*4).fadeIn(t1).delay(t2).fadeOut(t1);
-    	$('mouth img#3').delay(t1*8).fadeIn(t1).delay(t2).fadeOut(t1);
-    	$('mouth img#4').delay(t1*12).fadeIn(t1).delay(t2).fadeOut(t1);
-    	$('mouth img#5').delay(t1*16).fadeIn(t1).delay(t2).fadeOut(t1);
-    	$('mouth img#6').delay(t1*20).fadeIn(t1).delay(t2).fadeOut(t1);
-    	$('mouth img#7').delay(t1*24).fadeIn(t1).delay(t2).fadeOut(t1);
-    	$('mouth img#8').delay(t1*28).fadeIn(t1).delay(t2).fadeOut(t1);
-      $('mouth img#9').delay(t1*32).fadeIn(t1).delay(t2).fadeOut(t1);
-      $('mouth img#10').delay(t1*36).fadeIn(t1).delay(t2).fadeOut(t1);
+    window.setTimeout(() => {
+      frame.style.opacity = '0';
+      window.setTimeout(() => {
+        frame.style.display = 'none';
+        activeIndex = (activeIndex + 1) % frames.length;
+        showNextFrame();
+      }, fadeDuration);
+    }, frameDuration - fadeDuration);
+  }
 
-  	};
-
-    loop();
-
-  	var looper = setInterval(loop, t1*40);
+  showNextFrame();
 });

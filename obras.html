@@ -1,32 +1,32 @@
-<!DOCTYPE HTML>
+<!doctype html>
 <html>
 <head>
-	<title>Galer&iacute;a Fisura</title>
+	<title>Obras | Fisura Galería</title>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 
 	<!-- Primary Meta Tags -->
-	<meta name="title" content="Fisura Galería">
+	<meta name="title" content="Obras | Fisura Galería">
 	<meta name="description" content="Fisura es un proyecto creado por los artistas Samuel Chambi y Natalia Documet.
 
 	En conjunto crearon una galería donde las barreras establecidas por las grandes instituciones del arte se rompen, donde las relaciones son horizontales y el arte, en vez de intimidar, invita a acercarse, disfrutarlo y conocerlo.">
 
 	<!-- Open Graph / Facebook -->
 	<meta property="og:type" content="website">
-	<meta property="og:url" content="http://fisuragaleria.com/">
-	<meta property="og:title" content="Fisura Galería">
+	<meta property="og:url" content="https://fisuragaleria.com/obras">
+	<meta property="og:title" content="Obras | Fisura Galería">
 	<meta property="og:description" content="Fisura es un proyecto creado por los artistas Samuel Chambi y Natalia Documet.
 
 	En conjunto crearon una galería donde las barreras establecidas por las grandes instituciones del arte se rompen, donde las relaciones son horizontales y el arte, en vez de intimidar, invita a acercarse, disfrutarlo y conocerlo.">
-	<meta property="og:image" content="https://raw.githubusercontent.com/fabohax/fisura/master/img/cover.jpg">
+	<meta property="og:image" content="https://fisuragaleria.com/img/cover.jpg">
 
 	<!-- Twitter -->
 	<meta property="twitter:card" content="summary_large_image">
-	<meta property="twitter:url" content="http://fisuragaleria.com/">
-	<meta property="twitter:title" content="Fisura Galería">
+	<meta property="twitter:url" content="https://fisuragaleria.com/obras">
+	<meta property="twitter:title" content="Obras | Fisura Galería">
 	<meta property="twitter:description" content="Fisura es un proyecto creado por los artistas Samuel Chambi y Natalia Documet.
 	En conjunto crearon una galería donde las barreras establecidas por las grandes instituciones del arte se rompen, donde las relaciones son horizontales y el arte, en vez de intimidar, invita a acercarse, disfrutarlo y conocerlo.">
-	<meta property="twitter:image" content="https://raw.githubusercontent.com/fabohax/fisura/master/img/cover.jpg">
+	<meta property="twitter:image" content="https://fisuragaleria.com/img/cover.jpg">
 
 	<link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
 	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@600&display=swap" rel="stylesheet">
@@ -52,161 +52,160 @@
 	<meta name="theme-color" content="#fff">
 
 	<link rel="stylesheet" type="text/css" href="css/front.css">
-	<link rel="stylesheet" type="text/css" href="css/gall.css">	
+	<link rel="stylesheet" type="text/css" href="css/gall.css">
 
-	<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-	
+
 	<script type="text/javascript" src="js/gall.js"></script>
-	<script type="text/javascript" src="js/load.js"></script>
 
+	<script src="js/image-loading.js" defer></script>
 </head>
 <body>
-	<logo><a href="index"><img src="img/logo.svg"></a></logo>
-	<front>
-		<open></open>
-		<close></close>
+	<div class="site-logo"><a href="index"><img src="img/logo.svg" alt="Fisura Galería"></a></div>
+	<nav class="site-nav" role="navigation" aria-label="Navegación principal">
+		<button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false"></button>
+		<button class="menu-close" type="button" aria-label="Cerrar menú" hidden></button>
 		<a href="index"><span id="inicio">INICIO</span></a>
 		<a href="obras"><span id="obras">OBRAS</span></a>
 		<a href="artistas"><span id="artistas">ARTISTAS</span></a>
 		<a href="nosotros"><span id="nosotros">NOSOTROS</span></a>
 		<a href="contacto"><span id="contacto">CONTACTO</span></a>
-	</front>
-	<list>
-		<span id="a1">Emilio Longhi</span>
-		<span id="a2">Gonzalo Benavente</span>
-		<span id="a3">Ian Tevo</span>
-		<span id="a4">Ines Wiese</span>
-		<span id="a5">Juan Carlos Huincho</span>
-		<span id="a6">Natalia Documet</span>
-		<span id="a7">Rafael Pascuale</span>
-		<span id="a8">Richard Arévalo</span>
-		<span id="a9">Samuel Chambi</span>
-		<span id="a10">Yen Plascencia</span>		
-	</list>
-	<buy>
+	</nav>
+	<section class="artist-list" role="group" aria-label="Elige un artista">
+		<button type="button" class="artist-button" data-gallery="1" aria-controls="gallery-1">Emilio Longhi</button>
+		<button type="button" class="artist-button" data-gallery="2" aria-controls="gallery-2">Gonzalo Benavente</button>
+		<button type="button" class="artist-button" data-gallery="3" aria-controls="gallery-3">Ian Tevo</button>
+		<button type="button" class="artist-button" data-gallery="4" aria-controls="gallery-4">Ines Wiese</button>
+		<button type="button" class="artist-button" data-gallery="5" aria-controls="gallery-5">Juan Carlos Huincho</button>
+		<button type="button" class="artist-button" data-gallery="6" aria-controls="gallery-6">Natalia Documet</button>
+		<button type="button" class="artist-button" data-gallery="7" aria-controls="gallery-7">Rafael Pascuale</button>
+		<button type="button" class="artist-button" data-gallery="8" aria-controls="gallery-8">Richard Arévalo</button>
+		<button type="button" class="artist-button" data-gallery="9" aria-controls="gallery-9">Samuel Chambi</button>
+		<button type="button" class="artist-button" data-gallery="10" aria-controls="gallery-10">Yen Plascencia</button>
+	</section>
+	<div class="contact-cta">
 		<a href="contacto"><span>Contactar Galería</span></a>
-	</buy>	
-	<x><img src="img/close.svg"></x>
-	<back></back>
-	<next></next>
-	<box id="1">
-		<a href="#"><img class="loading" src="img/art/A06/05.jpg" width="none" ></a>
-		<a href="#"><img class="loading" src="img/art/A06/01.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A06/02.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A06/03.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A06/04.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A06/06.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A06/07.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A06/08.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A06/09.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A06/10.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A06/12.jpg" width="none" loading="lazy"></a>
-	</box>
-	<box id="2">
-		<a href="#"><img class="loading" src="img/art/A08/01.jpg" width="none"></a>
-		<a href="#"><img class="loading" src="img/art/A08/01_1.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A08/02.gif" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A08/02.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A08/03.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A08/04.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A08/05.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A08/05_1.jpg" width="none" loading="lazy"></a>
-	</box>
-	<box id="3">
-		<a href="#"><img class="loading" src="img/art/A07/03.jpg" width="none"></a>
-		<a href="#"><img class="loading" src="img/art/A07/01.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A07/02.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A07/04.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A07/05.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A07/06.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A07/07.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A07/08.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A07/09.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A07/10.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A07/11.jpg" width="none" loading="lazy"></a>
-	</box>
-		
-	<box id="4">
-		<a href="#"><img class="loading" src="img/art/A10/07.jpg" width="none"></a>
-		<a href="#"><img class="loading" src="img/art/A10/01.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A10/02.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A10/03.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A10/04.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A10/05.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A10/06.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A10/08.jpg" width="none" loading="lazy"></a>
-	</box>
-	<box  id="5">
-		<a href="#"><img class="loading" src="img/art/A04/01.jpg" width="none"></a>
-		<a href="#"><img class="loading" src="img/art/A04/02.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A04/03.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A04/04.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A04/05.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A04/06.jpg" width="none" loading="lazy"></a>
-	</box>
-	<box  id="6">
-		<a href="#"><img class="loading" src="img/art/A01/09.jpg" width="none"></a>
-		<a href="#"><img class="loading" src="img/art/A01/01.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A01/02.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A01/03.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A01/04.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A01/05.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A01/06.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A01/07.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A01/08.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A01/10.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A01/11.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A01/12.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A01/13.jpg" width="none" loading="lazy"></a>
-	</box>
-	<box  id="7">
-		<a href="#"><img class="loading" src="img/art/A02/09.jpg" width="none"></a>
-		<a href="#"><img class="loading" src="img/art/A02/01.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A02/02.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A02/03.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A02/04.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A02/05.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A02/06.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A02/07.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A02/08.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A02/10.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A02/11.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A02/12.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A02/13.jpg" width="none" loading="lazy"></a>
-	</box>
-	<box  id="8">
-		<a href="#"><img class="loading" src="img/art/A03/05.jpg" width="none"></a>
-		<a href="#"><img class="loading" src="img/art/A03/01.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A03/02.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A03/03.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A03/04.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A03/06.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A03/07.jpg" width="none" loading="lazy"></a>
-	</box>
-	<box  id="9">
-		<a href="#"><img class="loading" src="img/art/A05/06.jpg" width="none"></a>
-		<a href="#"><img class="loading" src="img/art/A05/07.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A05/08.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A05/09.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A05/10.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A05/01.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A05/02.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A05/03.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A05/04.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A05/05.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A05/12.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A05/13.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A05/14.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A05/15.jpg" width="none" loading="lazy"></a>
-	</box>
-	<box  id="10">
-		<a href="#"><img class="loading" src="img/art/A09/05.jpg" width="none"></a>
-		<a href="#"><img class="loading" src="img/art/A09/01.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A09/02.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A09/03.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A09/04.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A09/06.jpg" width="none" loading="lazy"></a>
-		<a href="#"><img class="loading" src="img/art/A09/07.jpg" width="none" loading="lazy"></a>
-	</box>
+	</div>
+	<button class="gallery-close" type="button" aria-label="Volver a la lista de artistas"><img src="img/close.svg" alt=""></button>
+	<div class="gallery-back"></div>
+	<div class="gallery-next"></div>
+	<section class="gallery-box" id="gallery-1" role="region" aria-label="Emilio Longhi gallery">
+		<a href="img/art/A06/05.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A06/05.jpg"   width="1000" height="1500" alt="Artwork by Emilio Longhi"></a>
+		<a href="img/art/A06/01.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A06/01.jpg"  loading="lazy" width="3096" height="4128" alt="Artwork by Emilio Longhi"></a>
+		<a href="img/art/A06/02.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A06/02.jpg"  loading="lazy" width="3872" height="2592" alt="Artwork by Emilio Longhi"></a>
+		<a href="img/art/A06/03.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A06/03.jpg"  loading="lazy" width="4288" height="2848" alt="Artwork by Emilio Longhi"></a>
+		<a href="img/art/A06/04.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A06/04.jpg"  loading="lazy" width="1296" height="1936" alt="Artwork by Emilio Longhi"></a>
+		<a href="img/art/A06/06.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A06/06.jpg"  loading="lazy" width="2880" height="4320" alt="Artwork by Emilio Longhi"></a>
+		<a href="img/art/A06/07.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A06/07.jpg"  loading="lazy" width="1936" height="1296" alt="Artwork by Emilio Longhi"></a>
+		<a href="img/art/A06/08.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A06/08.jpg"  loading="lazy" width="2304" height="3456" alt="Artwork by Emilio Longhi"></a>
+		<a href="img/art/A06/09.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A06/09.jpg"  loading="lazy" width="3297" height="4945" alt="Artwork by Emilio Longhi"></a>
+		<a href="img/art/A06/10.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A06/10.jpg"  loading="lazy" width="3648" height="5472" alt="Artwork by Emilio Longhi"></a>
+		<a href="img/art/A06/12.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A06/12.jpg"  loading="lazy" width="4000" height="6000" alt="Artwork by Emilio Longhi"></a>
+	</section>
+	<section class="gallery-box" id="gallery-2" role="region" aria-label="Gonzalo Benavente gallery">
+		<a href="img/art/A08/01.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A08/01.jpg"  width="992" height="824" alt="Artwork by Gonzalo Benavente"></a>
+		<a href="img/art/A08/01_1.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A08/01_1.jpg"  loading="lazy" width="992" height="631" alt="Artwork by Gonzalo Benavente"></a>
+		<a href="img/art/A08/02.gif" target="_blank" rel="noopener"><img class="loading" src="img/art/A08/02.gif"  loading="lazy" width="900" height="900" alt="Artwork by Gonzalo Benavente"></a>
+		<a href="img/art/A08/02.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A08/02.jpg"  loading="lazy" width="992" height="657" alt="Artwork by Gonzalo Benavente"></a>
+		<a href="img/art/A08/03.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A08/03.jpg"  loading="lazy" width="657" height="992" alt="Artwork by Gonzalo Benavente"></a>
+		<a href="img/art/A08/04.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A08/04.jpg"  loading="lazy" width="697" height="992" alt="Artwork by Gonzalo Benavente"></a>
+		<a href="img/art/A08/05.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A08/05.jpg"  loading="lazy" width="992" height="657" alt="Artwork by Gonzalo Benavente"></a>
+		<a href="img/art/A08/05_1.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A08/05_1.jpg"  loading="lazy" width="992" height="657" alt="Artwork by Gonzalo Benavente"></a>
+	</section>
+	<section class="gallery-box" id="gallery-3" role="region" aria-label="Ian Tevo gallery">
+		<a href="img/art/A07/03.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A07/03.jpg"  width="662" height="992" alt="Artwork by Ian Tevo"></a>
+		<a href="img/art/A07/01.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A07/01.jpg"  loading="lazy" width="662" height="992" alt="Artwork by Ian Tevo"></a>
+		<a href="img/art/A07/02.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A07/02.jpg"  loading="lazy" width="661" height="992" alt="Artwork by Ian Tevo"></a>
+		<a href="img/art/A07/04.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A07/04.jpg"  loading="lazy" width="662" height="992" alt="Artwork by Ian Tevo"></a>
+		<a href="img/art/A07/05.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A07/05.jpg"  loading="lazy" width="992" height="662" alt="Artwork by Ian Tevo"></a>
+		<a href="img/art/A07/06.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A07/06.jpg"  loading="lazy" width="992" height="744" alt="Artwork by Ian Tevo"></a>
+		<a href="img/art/A07/07.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A07/07.jpg"  loading="lazy" width="992" height="744" alt="Artwork by Ian Tevo"></a>
+		<a href="img/art/A07/08.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A07/08.jpg"  loading="lazy" width="992" height="744" alt="Artwork by Ian Tevo"></a>
+		<a href="img/art/A07/09.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A07/09.jpg"  loading="lazy" width="992" height="662" alt="Artwork by Ian Tevo"></a>
+		<a href="img/art/A07/10.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A07/10.jpg"  loading="lazy" width="992" height="744" alt="Artwork by Ian Tevo"></a>
+		<a href="img/art/A07/11.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A07/11.jpg"  loading="lazy" width="992" height="744" alt="Artwork by Ian Tevo"></a>
+	</section>
+
+	<section class="gallery-box" id="gallery-4" role="region" aria-label="Inés Wiese gallery">
+		<a href="img/art/A10/07.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A10/07.jpg"  width="657" height="992" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A10/01.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A10/01.jpg"  loading="lazy" width="992" height="657" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A10/02.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A10/02.jpg"  loading="lazy" width="992" height="657" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A10/03.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A10/03.jpg"  loading="lazy" width="992" height="657" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A10/04.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A10/04.jpg"  loading="lazy" width="992" height="657" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A10/05.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A10/05.jpg"  loading="lazy" width="657" height="992" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A10/06.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A10/06.jpg"  loading="lazy" width="992" height="657" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A10/08.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A10/08.jpg"  loading="lazy" width="657" height="992" alt="Artwork by Inés Wiese"></a>
+	</section>
+	<section class="gallery-box"  id="gallery-5" role="region" aria-label="Juan Carlos Huincho gallery">
+		<a href="img/art/A04/01.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A04/01.jpg"  width="661" height="992" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A04/02.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A04/02.jpg"  loading="lazy" width="661" height="992" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A04/03.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A04/03.jpg"  loading="lazy" width="662" height="992" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A04/04.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A04/04.jpg"  loading="lazy" width="661" height="992" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A04/05.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A04/05.jpg"  loading="lazy" width="661" height="992" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A04/06.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A04/06.jpg"  loading="lazy" width="661" height="992" alt="Artwork by Inés Wiese"></a>
+	</section>
+	<section class="gallery-box"  id="gallery-6" role="region" aria-label="Natalia Documet gallery">
+		<a href="img/art/A01/09.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A01/09.jpg"  width="1630" height="1034" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A01/01.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A01/01.jpg"  loading="lazy" width="3840" height="2560" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A01/02.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A01/02.jpg"  loading="lazy" width="2399" height="3598" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A01/03.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A01/03.jpg"  loading="lazy" width="992" height="704" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A01/04.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A01/04.jpg"  loading="lazy" width="1258" height="1034" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A01/05.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A01/05.jpg"  loading="lazy" width="1335" height="1034" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A01/06.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A01/06.jpg"  loading="lazy" width="992" height="665" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A01/07.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A01/07.jpg"  loading="lazy" width="2448" height="3264" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A01/08.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A01/08.jpg"  loading="lazy" width="3054" height="3051" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A01/10.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A01/10.jpg"  loading="lazy" width="2046" height="2747" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A01/11.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A01/11.jpg"  loading="lazy" width="750" height="1090" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A01/12.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A01/12.jpg"  loading="lazy" width="1083" height="1034" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A01/13.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A01/13.jpg"  loading="lazy" width="2876" height="1995" alt="Artwork by Inés Wiese"></a>
+	</section>
+	<section class="gallery-box"  id="gallery-7" role="region" aria-label="Rafael Pascuale gallery">
+		<a href="img/art/A02/09.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A02/09.jpg"  width="729" height="992" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A02/01.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A02/01.jpg"  loading="lazy" width="815" height="992" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A02/02.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A02/02.jpg"  loading="lazy" width="786" height="992" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A02/03.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A02/03.jpg"  loading="lazy" width="830" height="992" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A02/04.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A02/04.jpg"  loading="lazy" width="893" height="992" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A02/05.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A02/05.jpg"  loading="lazy" width="767" height="992" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A02/06.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A02/06.jpg"  loading="lazy" width="992" height="804" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A02/07.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A02/07.jpg"  loading="lazy" width="992" height="776" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A02/08.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A02/08.jpg"  loading="lazy" width="992" height="692" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A02/10.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A02/10.jpg"  loading="lazy" width="775" height="992" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A02/11.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A02/11.jpg"  loading="lazy" width="992" height="634" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A02/12.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A02/12.jpg"  loading="lazy" width="626" height="992" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A02/13.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A02/13.jpg"  loading="lazy" width="665" height="992" alt="Artwork by Inés Wiese"></a>
+	</section>
+	<section class="gallery-box"  id="gallery-8" role="region" aria-label="Richard Arévalo gallery">
+		<a href="img/art/A03/05.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A03/05.jpg"  width="661" height="992" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A03/01.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A03/01.jpg"  loading="lazy" width="661" height="992" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A03/02.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A03/02.jpg"  loading="lazy" width="661" height="992" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A03/03.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A03/03.jpg"  loading="lazy" width="659" height="992" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A03/04.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A03/04.jpg"  loading="lazy" width="659" height="992" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A03/06.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A03/06.jpg"  loading="lazy" width="746" height="992" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A03/07.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A03/07.jpg"  loading="lazy" width="740" height="992" alt="Artwork by Inés Wiese"></a>
+	</section>
+	<section class="gallery-box"  id="gallery-9" role="region" aria-label="Samuel Chambi gallery">
+		<a href="img/art/A05/06.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A05/06.jpg"  width="1000" height="800" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A05/07.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A05/07.jpg"  loading="lazy" width="2552" height="2000" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A05/08.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A05/08.jpg"  loading="lazy" width="2126" height="1704" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A05/09.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A05/09.jpg"  loading="lazy" width="2551" height="2000" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A05/10.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A05/10.jpg"  loading="lazy" width="2126" height="1701" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A05/01.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A05/01.jpg"  loading="lazy" width="1077" height="874" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A05/02.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A05/02.jpg"  loading="lazy" width="1020" height="843" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A05/03.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A05/03.jpg"  loading="lazy" width="1011" height="1020" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A05/04.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A05/04.jpg"  loading="lazy" width="1105" height="1361" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A05/05.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A05/05.jpg"  loading="lazy" width="1017" height="1020" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A05/12.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A05/12.jpg"  loading="lazy" width="1134" height="1134" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A05/13.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A05/13.jpg"  loading="lazy" width="1133" height="1133" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A05/14.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A05/14.jpg"  loading="lazy" width="1133" height="1130" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A05/15.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A05/15.jpg"  loading="lazy" width="1134" height="1134" alt="Artwork by Inés Wiese"></a>
+	</section>
+	<section class="gallery-box"  id="gallery-10" role="region" aria-label="Yen Plascencia gallery">
+		<a href="img/art/A09/05.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A09/05.jpg"  width="992" height="712" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A09/01.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A09/01.jpg"  loading="lazy" width="663" height="992" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A09/02.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A09/02.jpg"  loading="lazy" width="677" height="992" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A09/03.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A09/03.jpg"  loading="lazy" width="744" height="992" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A09/04.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A09/04.jpg"  loading="lazy" width="744" height="992" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A09/06.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A09/06.jpg"  loading="lazy" width="917" height="992" alt="Artwork by Inés Wiese"></a>
+		<a href="img/art/A09/07.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A09/07.jpg"  loading="lazy" width="912" height="992" alt="Artwork by Inés Wiese"></a>
+	</section>
 </body>
 </html>

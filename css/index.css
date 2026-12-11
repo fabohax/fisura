@@ -31,7 +31,6 @@
 ::-webkit-scrollbar-thumb:hover {
   background: #000;
 }
-}
 
 body{
 	position:relative;
@@ -66,7 +65,7 @@ a{
 
 
 
-logo{
+.site-logo{
 	position:absolute;
 	display:block;
 	top:0vh;
@@ -74,12 +73,12 @@ logo{
 	z-index:1000;
 }
 
-logo img{
+.site-logo img{
 	width:21vh;
 	filter: invert(0);
 }
 
-front{
+.site-nav{
 	position:fixed;
 	display:block;
 	top:0px;
@@ -92,10 +91,10 @@ front{
 	z-index:1000;
 }
 
-front a{
+.site-nav a{
 }
 
-front a span{
+.site-nav a span{
 	position: relative;
 	display:block;
 	left:2vh;
@@ -140,7 +139,7 @@ front a span{
 	top:87.5vh;
 }
 
-mouth{
+.hero-carousel{
 	position:absolute;
 	display:block;
 	top:50vh;
@@ -148,7 +147,7 @@ mouth{
 	text-align: center;
 }
 
-mouth img{
+.hero-carousel img{
 	position: absolute;
 	display: none;
 	width: auto;
@@ -157,13 +156,14 @@ mouth img{
 	text-align: center;
 	z-index:1000;
     transform: translate(-50%, -50%);
+	transition: opacity 1.5s ease;
 }
 
 slide a{
 	font-size:1.75vh;
 }
 
-mouth h1{
+.hero-carousel h1{
 	position: relative;
 	display: block;
 	top:25vh;
@@ -179,7 +179,7 @@ mouth h1{
 	line-height: 10vh;
 }
 
-mouth h1:hover{
+.hero-carousel h1:hover{
 	background: #000;
 	color:#fff;
 }
@@ -188,7 +188,7 @@ mouth h1:hover{
 
 @media only screen and (max-width: 1025px) {
 
-	logo{
+	.site-logo{
 		position:absolute;
 		display:block;
 		top:-5vh;
@@ -196,12 +196,12 @@ mouth h1:hover{
 		z-index:1000;
 	}
 
-	logo img{
+	.site-logo img{
 		width:21vh;
 		filter: invert(0);
 	}
 
-	mouth{
+	.hero-carousel{
 		position:absolute;
 		display:block;
 		top:50vh;
@@ -209,7 +209,7 @@ mouth h1:hover{
 		text-align: center;
 	}
 
-	mouth img{
+	.hero-carousel img{
 		position: absolute;
 		display: none;
 		width: auto;

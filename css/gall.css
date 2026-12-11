@@ -14,7 +14,7 @@ body{
 	font-weight:bolder;
 }
 
-list{
+.artist-list{
 	position: fixed;
 	display: block;
 	top:50vh;
@@ -26,7 +26,7 @@ list{
 	z-index: 100;
 }
 
-list span{
+.artist-list span, .artist-button{
 	position: relative;
 	display: block;
 	margin:2vh 0vh;
@@ -34,12 +34,24 @@ list span{
 	user-select: none;
 }
 
-.loading {
+.artist-button {
+	border: 0;
+	padding: 0;
+	background: transparent;
+	color: inherit;
+	font: inherit;
+	text-align: inherit;
+}
+
+[hidden] { display: none !important; }
+
+.loading, .is-loading {
   background: url("../img/loading.gif") no-repeat center;
 }
 
 
 @media only screen and (min-width: 1025px) {
+	.menu-toggle, .menu-close { display: none; }
 
 
 	/* width */
@@ -75,11 +87,11 @@ list span{
 	}
 
 
-	list span:hover{
+	.artist-list span:hover, .artist-button:hover, .artist-button:focus-visible{
 		text-decoration: underline;
 	}
 
-	buy{
+	.contact-cta{
 		position: fixed;
 		display: block;
 		bottom:2vh;
@@ -87,13 +99,13 @@ list span{
 		z-index: 100;
 	}
 
-	buy a{
+	.contact-cta a{
 		color:#000;
 		font-weight: bolder;
 		font-size:2vh;
 	}
 
-	box{
+	.gallery-box{
 		position: absolute;
 		display: block;
 		overflow-x: hidden;
@@ -121,12 +133,12 @@ list span{
 		-webkit-overflow-scrolling: touch; /*iOS Safari */
 	}
 
-	box > a {
+	.gallery-box > a {
 	  scroll-snap-align: center;
 	  scroll-snap-stop: always;
 	}
 
-	box a{
+	.gallery-box a{
 		position: relative;
 		display: flex;
 		min-width:100vh;
@@ -138,7 +150,7 @@ list span{
 		scroll-snap-stop: always;
 	}
 
-	box a img{
+	.gallery-box a img{
 		position:relative;
 		display: block;
 		height:100vh;
@@ -149,7 +161,7 @@ list span{
 		scroll-snap-stop: always;
 	}
 
-	x{
+	.gallery-close{
 		display: none;
 	}
 
@@ -166,11 +178,11 @@ list span{
 		overflow-y: hidden;
 	}
 
-	logo{
+	.site-logo{
 		display: none;
 	}
 
-	list{
+	.artist-list{
 		position: fixed;
 		display:block;
 		top:50vh;
@@ -180,16 +192,16 @@ list span{
 		z-index: 1000;
 	}
 
-	list span{
+	.artist-list span, .artist-button{
 		width:100vw;
 	}
 
-	buy{
+	.contact-cta{
 		display:none;
 	}
 
 
-	box{
+	.gallery-box{
 		position: relative;
 		display: none;
 		top:0vh;
@@ -214,18 +226,15 @@ list span{
 		/*opacity: 0;*/
 	}
 
-	#1{
-		display:none;
-	}
 
-	box > a{
+	.gallery-box > a{
 		scroll-snap-stop:always;
         -webkit-scroll-snap-stop:always;
 		-ms-scroll-snap-stop:always;
 	}
 
 
-	box a{
+	.gallery-box a{
 		display: block;
 		background: #fff;
 		scroll-snap-align: center;
@@ -234,20 +243,20 @@ list span{
 		width:101vw;
 	}
 
-	box a img{
+	.gallery-box a img{
 		width: 100vw;
 		scroll-snap-stop:always;
         -webkit-scroll-snap-stop:always;
 		-ms-scroll-snap-stop:always;
 	}
 
-	front{
+	.site-nav{
 		height: 3vh;
 		overflow: hidden;
 		z-index: 5000;
 	}
 
-	open{
+	.menu-toggle, .menu-close{
 		position: fixed;
 		display: block;
 		top:0vh;
@@ -257,9 +266,8 @@ list span{
 		z-index: 5000;
 	}
 
-	close{
+	.menu-close{
 		position: fixed;
-		display: none;
 		top:0vh;
 		left:0vw;
 		height: 12vh;
@@ -267,7 +275,7 @@ list span{
 		z-index:5000;
 	}
 
-	back{
+	.gallery-back{
 		position:fixed;
 		display:none;
 		top:0vh;
@@ -278,7 +286,7 @@ list span{
 		z-index:3000;
 	}
 
-	next{
+	.gallery-next{
 		position:fixed;
 		display: none;
 		top:0vh;
@@ -289,21 +297,30 @@ list span{
 		z-index: 3000;
 	}
 
-	x{
+	.gallery-close{
 		position:fixed;
-		display:none;
+		display:block;
 		top:0vh;
 		right:0vh;
 		height:12.5vh;
 		width:100vw;
 		background: transparent;
 		z-index:3500;
+		border: 0;
+		padding: 0;
+		text-align: right;
 	}
 
-	x img{
+	.gallery-close img{
 		position: fixed;
 		display: block;
 		height: 3vh;
 		right:0vw;
+	}
+
+	.menu-toggle, .menu-close {
+		background: transparent;
+		border: 0;
+		cursor: pointer;
 	}
 }

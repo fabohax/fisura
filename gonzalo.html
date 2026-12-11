@@ -1,40 +1,37 @@
-<!DOCTYPE HTML5>
+<!doctype html>
 <html>
 <head>
-  <title>FISURA</title>
+	<title>Gonzalo Benavente | Fisura Galería</title>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 
 	<!-- Primary Meta Tags -->
-	<title>Gonzalo Benavente</title>
-	<meta name="title" content="Fisura Galería">
+	<meta name="title" content="Gonzalo Benavente | Fisura Galería">
 	<meta name="description" content="Fisura es un proyecto creado por los artistas Samuel Chambi y Natalia Documet.
 
 	En conjunto crearon una galería donde las barreras establecidas por las grandes instituciones del arte se rompen, donde las relaciones son horizontales y el arte, en vez de intimidar, invita a acercarse, disfrutarlo y conocerlo.">
 
 	<!-- Open Graph / Facebook -->
 	<meta property="og:type" content="website">
-	<meta property="og:url" content="http://fisuragaleria.com/">
-	<meta property="og:title" content="Fisura Galería">
+	<meta property="og:url" content="https://fisuragaleria.com/gonzalo">
+	<meta property="og:title" content="Gonzalo Benavente | Fisura Galería">
 	<meta property="og:description" content="Fisura es un proyecto creado por los artistas Samuel Chambi y Natalia Documet.
 
 	En conjunto crearon una galería donde las barreras establecidas por las grandes instituciones del arte se rompen, donde las relaciones son horizontales y el arte, en vez de intimidar, invita a acercarse, disfrutarlo y conocerlo.">
-	<meta property="og:image" content="https://raw.githubusercontent.com/fabohax/fisura/master/img/cover.jpg">
+	<meta property="og:image" content="https://fisuragaleria.com/img/cover.jpg">
 
 	<!-- Twitter -->
 	<meta property="twitter:card" content="summary_large_image">
-	<meta property="twitter:url" content="http://fisuragaleria.com/">
-	<meta property="twitter:title" content="Fisura Galería">
+	<meta property="twitter:url" content="https://fisuragaleria.com/gonzalo">
+	<meta property="twitter:title" content="Gonzalo Benavente | Fisura Galería">
 	<meta property="twitter:description" content="Fisura es un proyecto creado por los artistas Samuel Chambi y Natalia Documet.
 	En conjunto crearon una galería donde las barreras establecidas por las grandes instituciones del arte se rompen, donde las relaciones son horizontales y el arte, en vez de intimidar, invita a acercarse, disfrutarlo y conocerlo.">
-	<meta property="twitter:image" content="https://raw.githubusercontent.com/fabohax/fisura/master/img/cover.jpg">
+	<meta property="twitter:image" content="https://fisuragaleria.com/img/cover.jpg">
 
 	<link rel="stylesheet" href="css/css.css">
 	<link rel="stylesheet" href="css/front.css">
 	<link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
 
-	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-	<script src="js/js.js"></script>
 
 	<link rel="shortcut icon" href="ico/favicon.ico" type="image/x-icon">
 	<link rel="icon" href="ico/favicon.ico" type="image/x-icon">
@@ -55,25 +52,26 @@
 	<meta name="msapplication-TileColor" content="#fff">
 	<meta name="msapplication-TileImage" content="ico/ms-icon-144x144.png">
 	<meta name="theme-color" content="#fff">
+	<script src="js/image-loading.js" defer></script>
 </head>
 <body>
-	<front>
+	<nav class="site-nav" role="navigation" aria-label="Navegación principal">
 		<a href="index"><span id="inicio">INICIO</span></a>
 		<a href="obras"><span id="obras">OBRAS</span></a>
 		<a href="artistas"><span id="artistas">ARTISTAS</span></a>
 		<a href="nosotros"><span id="nosotros">NOSOTROS</span></a>
 		<a href="contacto"><span id="contacto">CONTACTO</span></a>
-	</front>
-	<logo>
-		<a href="index"><img src="img/logo.svg">	</a>
-	</logo>
-	<profile>
-		<a href="artists/nat"><img class="loading" src="img/art/A08/face.jpg"><a>
+	</nav>
+	<div class="site-logo">
+		<a href="index"><img src="img/logo.svg" alt="Fisura Galería">	</a>
+	</div>
+	<main class="artist-profile">
+		<a href="img/art/A08/face.jpg" target="_blank" rel="noopener"><img class="loading" src="img/art/A08/face.jpg" alt="Portrait of Gonzalo Benavente"></a>
 		<br>
 		<h2><a href="artists/nat"><span><strong>Gonzalo Benavente</strong></span></a></h2>
 		<br>
 		<br>
-		<state>
+		<div class="profile-state">
 			<span>
 				Actualmente reside en Lima. Egresado de la Escuela Nacional Superior Autónoma de Bellas Artes del Perú. Medalla de Oro en la especialidad de Escultura 2018 y distinción al Mérito Académico 2018. Ha participado en distintas muestras colectivas e individuales. El trabajo que realiza está enfocado en la relación del ciudadano con la memoria colectiva e individual a partir del periodo de violencia política en el país. Las obras que realiza en su mayoría son
 				interactivas con el objetivo de integrar aquella memoria perdida en el espectador.		
@@ -138,10 +136,9 @@
 			<h5>2016-2019</h5> <span>Integrante del Grupo Gallinazo enfocados en proyectos de memoria
 			                política y social.</span><br>
 
-		</state>
+		</div>
 		<br>
 		<a href="obras"><span><h3>Obra</h3></span></a>
 	</art>
-	<script src="https://embed.small.chat/T013VD8U8KZG015N06PG7P.js" async></script>
 </body>
 </html>
